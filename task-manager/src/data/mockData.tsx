@@ -1,13 +1,16 @@
 import dayjs from "dayjs";
+
 export const StatusData = [
   { id: 1, name: "Todo" },
   { id: 2, name: "In Progress" },
   { id: 3, name: "Completed" },
 ];
+
 export const TypeData = [
   { id: 1, name: "Bugs" },
   { id: 2, name: "Feature" },
 ];
+
 export const AssigneeData = [
   { id: 1, name: "Louis" },
   { id: 2, name: "Jeffrey" },

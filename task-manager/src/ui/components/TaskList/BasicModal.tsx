@@ -10,7 +10,7 @@ import BasicDatePicker from "../NewTask/BasicDatePicker";
 import { useTheme } from "@/theme/useTheme";
 import CustomTextField from "../NewTask/CustomTextField";
 
-export default function BasicModal({
+export default function   BasicModal({
   id,
   title,
   description,

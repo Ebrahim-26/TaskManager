@@ -57,14 +57,16 @@ function NewTaskPanel() {
     setDueDate(dayjs());
     setPriority(1);
     setToastData({ message: `Created: ${title}`, color: "green" });
-
   };
   return (
     <div
       style={{ backgroundColor: colors.panel }}
       className="rounded-3xl p-5 flex flex-col overflow-y-auto scrollbar-hide w-full sm:w-[30%]"
     >
-      <form className="flex flex-col justify-between h-full w-[100%]">
+      <form
+        className="flex flex-col justify-between h-full w-[100%]"
+        onSubmit={addNewTask}
+      >
         <div className="flex flex-col gap-5">
           <p
             className="text-center text-2xl font-bold"
@@ -112,7 +114,6 @@ function NewTaskPanel() {
         </div>
         <button
           disabled={!createTask}
-          onClick={addNewTask}
           className="rounded-xl h-[3rem] font-bold "
           style={{
             backgroundColor: createTask ? colors.background : "grey",

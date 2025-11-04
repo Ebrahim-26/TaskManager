@@ -38,10 +38,10 @@ function ItemTile({ id }: TheDataType) {
       style={{
         borderRightColor:
           object?.status === 1
-            ? "red"
+            ? colors.pie1
             : object?.status === 2
-              ? "yellow"
-              : "green",
+            ? colors.pie2
+            : colors.pie3,
         borderRightWidth: "6px",
         borderStyle: "solid",
         backgroundColor: colors.taskItem,
@@ -68,15 +68,12 @@ function ItemTile({ id }: TheDataType) {
           <div>
             <div className="flex gap-2 items-center justify-end">
               <p
-                className="text-sm font-bolds bg-violet-500 px-2 rounded-full font-bold"
-                style={{ color: "white" }}
+                className="text-sm font-bolds px-2 rounded-full font-bold"
+                style={{ color: "white", backgroundColor: colors.typeBg }}
               >
                 {findType(object?.type || 1, typeData)}
               </p>
-              <p
-                className="text-orange-800 font-bold text-xl"
-                style={{ color: color }}
-              >
+              <p className="font-bold text-xl" style={{ color: color }}>
                 {symbol}
               </p>
             </div>
@@ -107,7 +104,8 @@ function ItemTile({ id }: TheDataType) {
               dueDate={object?.dueDate || null}
             />
             <button
-              className="cursor-pointer bg-[#9a0007] p-2 rounded-lg min-w-[5rem] text-sm text-white"
+              style={{ backgroundColor: colors.cancel, color: colors.white }}
+              className="cursor-pointer p-2 rounded-lg min-w-[5rem] text-sm font-bold"
               onClick={deleteTask}
             >
               Delete
