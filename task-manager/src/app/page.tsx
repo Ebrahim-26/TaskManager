@@ -19,7 +19,7 @@ function Page() {
           style={{ backgroundColor: colors.panel }}
           className="relative rounded-3xl flex flex-col scrollbar-hide w-full sm:w-[100%] justify-between gap-4"
         >
-          <div className="flex flex-col sm:flex-row gap-15 sm:gap-5 justify-between h-[100vh] sm:h-[100%] px-5 pt-5 ">
+          <div className="flex flex-col sm:flex-row gap-15 sm:gap-5 justify-between h-[100vh] sm:h-[100%] px-5 pt-5 pb-2">
             <DashboardPanel />
             <div className="hidden h-full sm:flex items-center justify-center">
               <div className="h-[95%] border-1 border-white/40"></div>
